@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runners.TestRunner" time="577.966" tests="26" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\Venka\.cache\selenium\chromedriver\win64\144.0.7559.133\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\Project\CapstoneAmazon\target\test-classes;E:\Project\CapstoneAmazon\target\classes;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-java\4.17.0\selenium-java-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-api\4.17.0\selenium-api-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.17.0\selenium-chrome-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.17.0\selenium-chromium-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-json\4.17.0\selenium-json-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.17.0\selenium-manager-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.17.0\selenium-devtools-v119-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.17.0\selenium-devtools-v120-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v121\4.17.0\selenium-devtools-v121-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.17.0\selenium-devtools-v85-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.17.0\selenium-edge-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.17.0\selenium-firefox-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-http\4.17.0\selenium-http-4.17.0.jar;C:\Users\Venka\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.17.0\selenium-ie-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.17.0\selenium-remote-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\Venka\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\Venka\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Venka\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Venka\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\Venka\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.23.1-alpha\opentelemetry-semconv-1.23.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-api\1.34.1\opentelemetry-api-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-context\1.34.1\opentelemetry-context-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.34.1\opentelemetry-exporter-logging-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.34.1\opentelemetry-sdk-common-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.34.1\opentelemetry-sdk-extension-autoconfigure-spi-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.34.1\opentelemetry-sdk-extension-autoconfigure-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.34.1-alpha\opentelemetry-api-events-1.34.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.34.1\opentelemetry-sdk-trace-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.34.1\opentelemetry-sdk-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.34.1\opentelemetry-sdk-metrics-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.34.1-alpha\opentelemetry-extension-incubator-1.34.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.34.1\opentelemetry-sdk-logs-1.34.1.jar;C:\Users\Venka\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-os\4.17.0\selenium-os-4.17.0.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.17.0\selenium-safari-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-support\4.17.0\selenium-support-4.17.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Venka\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Venka\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\Venka\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\Venka\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Venka\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Venka\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\Venka\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\Venka\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\Venka\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\Venka\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\Venka\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\Venka\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\Venka\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\Venka\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\Venka\AppData\Local\Temp\surefire16879567578681980557\surefirebooter-20260212090905017_3.jar C:\Users\Venka\AppData\Local\Temp\surefire16879567578681980557 2026-02-12T09-09-04_916-jvmRun1 surefire-20260212090905017_1tmp surefire_0-20260212090905017_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\Project\CapstoneAmazon\target\test-classes;E:\Project\CapstoneAmazon\target\classes;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-java\4.17.0\selenium-java-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-api\4.17.0\selenium-api-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.17.0\selenium-chrome-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.17.0\selenium-chromium-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-json\4.17.0\selenium-json-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.17.0\selenium-manager-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.17.0\selenium-devtools-v119-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.17.0\selenium-devtools-v120-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v121\4.17.0\selenium-devtools-v121-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.17.0\selenium-devtools-v85-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.17.0\selenium-edge-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.17.0\selenium-firefox-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-http\4.17.0\selenium-http-4.17.0.jar;C:\Users\Venka\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.17.0\selenium-ie-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.17.0\selenium-remote-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\Venka\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\Venka\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Venka\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Venka\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\Venka\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.23.1-alpha\opentelemetry-semconv-1.23.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-api\1.34.1\opentelemetry-api-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-context\1.34.1\opentelemetry-context-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.34.1\opentelemetry-exporter-logging-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.34.1\opentelemetry-sdk-common-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.34.1\opentelemetry-sdk-extension-autoconfigure-spi-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.34.1\opentelemetry-sdk-extension-autoconfigure-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.34.1-alpha\opentelemetry-api-events-1.34.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.34.1\opentelemetry-sdk-trace-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.34.1\opentelemetry-sdk-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.34.1\opentelemetry-sdk-metrics-1.34.1.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.34.1-alpha\opentelemetry-extension-incubator-1.34.1-alpha.jar;C:\Users\Venka\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.34.1\opentelemetry-sdk-logs-1.34.1.jar;C:\Users\Venka\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-os\4.17.0\selenium-os-4.17.0.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.17.0\selenium-safari-driver-4.17.0.jar;C:\Users\Venka\.m2\repository\org\seleniumhq\selenium\selenium-support\4.17.0\selenium-support-4.17.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\Venka\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Venka\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\Venka\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Venka\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\Venka\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\Venka\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Venka\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Venka\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\Venka\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\Venka\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\Venka\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\Venka\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\Venka\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\Venka\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\Venka\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\Venka\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\Venka\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\Venka\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\Venka\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\Venka\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Venka"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\Project\CapstoneAmazon"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Venka\AppData\Local\Temp\surefire16879567578681980557\surefirebooter-20260212090905017_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="Venka"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Venka\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Venka\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="E:\Project\CapstoneAmazon"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Venka\Downloads\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Program Files\Java\jdk-21.0.10\bin;C:\Program Files\Java\jdk-21.0.10\bin;C:\Program Files\Git\cmd;C:\Users\Venka\AppData\Local\Microsoft\WindowsApps;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Add product to cart&quot;, &quot;Cart Functionality&quot;](1)" classname="runners.TestRunner" time="17.414">
+    <system-out><![CDATA[
+Scenario: Add product to cart            # src/test/resources/features/cart.feature:3
+  Given user launches Amazon application # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"        # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product               # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  And user adds product to cart          # stepdefinitions.CartSteps.user_adds_product_to_cart()
+  Then product should be added to cart   # stepdefinitions.CartSteps.product_should_be_added_to_cart()
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Feb 12, 2026 9:09:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:09:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product added to cart successfully&quot;, &quot;Cart Functionality&quot;](2)" classname="runners.TestRunner" time="21.117">
+    <system-out><![CDATA[
+Scenario: Verify product added to cart successfully # src/test/resources/features/cart.feature:10
+  Given user launches Amazon application            # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                   # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                          # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  And user adds product to cart                     # stepdefinitions.CartSteps.user_adds_product_to_cart()
+  Then cart count should be updated                 # stepdefinitions.CartSteps.cart_count_should_be_updated()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:09:23 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:09:23 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Remove product from cart&quot;, &quot;Cart Functionality&quot;](3)" classname="runners.TestRunner" time="14.139">
+    <system-out><![CDATA[
+Scenario: Remove product from cart         # src/test/resources/features/cart.feature:17
+  Given user launches Amazon application   # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"          # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                 # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  And user adds product to cart            # stepdefinitions.CartSteps.user_adds_product_to_cart()
+  And user removes product from cart       # stepdefinitions.CartSteps.user_removes_product_from_cart()
+  Then product should be removed from cart # stepdefinitions.CartSteps.product_should_be_removed_from_cart()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:09:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:09:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify cart is empty after removal&quot;, &quot;Cart Functionality&quot;](4)" classname="runners.TestRunner" time="13.683">
+    <system-out><![CDATA[
+Scenario: Verify cart is empty after removal # src/test/resources/features/cart.feature:25
+  Given user launches Amazon application     # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"            # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                   # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  And user adds product to cart              # stepdefinitions.CartSteps.user_adds_product_to_cart()
+  And user removes product from cart         # stepdefinitions.CartSteps.user_removes_product_from_cart()
+  Then cart should be empty                  # stepdefinitions.CartSteps.cart_should_be_empty()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:09:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:09:59 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify Amazon home page loads successfully&quot;, &quot;Amazon Home Page&quot;](5)" classname="runners.TestRunner" time="5.47">
+    <system-out><![CDATA[
+Scenario: Verify Amazon home page loads successfully # src/test/resources/features/home.feature:3
+  Given user launches Amazon application             # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  Then Amazon home page should be displayed          # stepdefinitions.HomeSteps.amazon_home_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:12 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:12 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify location selection popup handling&quot;, &quot;Amazon Home Page&quot;](6)" classname="runners.TestRunner" time="6.52">
+    <system-out><![CDATA[
+Scenario: Verify location selection popup handling # src/test/resources/features/home.feature:7
+  Given user launches Amazon application           # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  Then location selection popup should be handled  # stepdefinitions.HomeSteps.location_selection_popup_should_be_handled()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of search box on home page&quot;, &quot;Amazon Home Page&quot;](7)" classname="runners.TestRunner" time="6.067">
+    <system-out><![CDATA[
+Scenario: Verify presence of search box on home page # src/test/resources/features/home.feature:11
+  Given user launches Amazon application             # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  Then search box should be visible                  # stepdefinitions.HomeSteps.search_box_should_be_visible()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:24 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:24 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of category navigation menu&quot;, &quot;Amazon Home Page&quot;](8)" classname="runners.TestRunner" time="6.06">
+    <system-out><![CDATA[
+Scenario: Verify presence of category navigation menu # src/test/resources/features/home.feature:15
+  Given user launches Amazon application              # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  Then category navigation menu should be displayed   # stepdefinitions.HomeSteps.category_navigation_menu_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of banners and deals section&quot;, &quot;Amazon Home Page&quot;](9)" classname="runners.TestRunner" time="15.372">
+    <system-out><![CDATA[
+Scenario: Verify presence of banners and deals section # src/test/resources/features/home.feature:19
+  Given user launches Amazon application               # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  Then banners and deals section should be displayed   # stepdefinitions.HomeSteps.banners_and_deals_section_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:36 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate to product details page&quot;, &quot;Product Details&quot;](10)" classname="runners.TestRunner" time="37.791">
+    <system-out><![CDATA[
+Scenario: Navigate to product details page      # src/test/resources/features/productDetails.feature:3
+  Given user launches Amazon application        # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"               # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                      # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  Then product details page should be displayed # stepdefinitions.ProductDetailsSteps.product_details_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:10:52 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:10:52 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product title is displayed&quot;, &quot;Product Details&quot;](11)" classname="runners.TestRunner" time="49.768">
+    <system-out><![CDATA[
+Scenario: Verify product title is displayed # src/test/resources/features/productDetails.feature:9
+  Given user launches Amazon application    # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"           # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                  # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  Then product title should be displayed    # stepdefinitions.ProductDetailsSteps.product_title_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:11:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:11:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product price is displayed&quot;, &quot;Product Details&quot;](12)" classname="runners.TestRunner" time="38.604">
+    <system-out><![CDATA[
+Scenario: Verify product price is displayed # src/test/resources/features/productDetails.feature:15
+  Given user launches Amazon application    # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"           # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                  # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  Then product price should be displayed    # stepdefinitions.ProductDetailsSteps.product_price_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:12:19 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:12:19 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product images are displayed&quot;, &quot;Product Details&quot;](13)" classname="runners.TestRunner" time="35.584">
+    <system-out><![CDATA[
+Scenario: Verify product images are displayed # src/test/resources/features/productDetails.feature:21
+  Given user launches Amazon application      # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"             # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                    # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  Then product images should be displayed     # stepdefinitions.ProductDetailsSteps.product_images_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:12:58 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:12:58 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product description section is visible&quot;, &quot;Product Details&quot;](14)" classname="runners.TestRunner" time="23.764">
+    <system-out><![CDATA[
+Scenario: Verify product description section is visible # src/test/resources/features/productDetails.feature:27
+  Given user launches Amazon application                # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                       # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user opens a product                              # stepdefinitions.ProductDetailsSteps.user_opens_a_product()
+  Then product description section should be visible    # stepdefinitions.ProductDetailsSteps.product_description_section_should_be_visible()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:13:34 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:13:34 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product listing page displays multiple products&quot;, &quot;Product Listing&quot;](15)" classname="runners.TestRunner" time="8.042">
+    <system-out><![CDATA[
+Scenario: Verify product listing page displays multiple products # src/test/resources/features/productListing.feature:3
+  Given user launches Amazon application                         # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "headphones"                            # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then multiple products should be displayed                     # stepdefinitions.ProductListingSteps.multiple_products_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:13:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:13:57 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply price filter and verify filtered results&quot;, &quot;Product Listing&quot;](16)" classname="runners.TestRunner" time="54.729">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id=&apos;filter-p_36&apos;]//li//a)[1] (tried for 15 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51395}, goog:processID: 11904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51395/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 548957aaeb821c3be5e5569e990c5fa7" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id='filter-p_36']//li//a)[1] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51395}, goog:processID: 11904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51395/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 548957aaeb821c3be5e5569e990c5fa7
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitForElementVisible(WaitUtils.java:15)
+	at pages.ProductListingPage.applyPriceFilter(ProductListingPage.java:40)
+	at stepdefinitions.ProductListingSteps.user_applies_price_filter(ProductListingSteps.java:40)
+	at ✽.user applies price filter(file:///E:/Project/CapstoneAmazon/src/test/resources/features/productListing.feature:11)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: Apply price filter and verify filtered results # src/test/resources/features/productListing.feature:8
+  Given user launches Amazon application                 # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "headphones"                    # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user applies price filter                          # stepdefinitions.ProductListingSteps.user_applies_price_filter()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id='filter-p_36']//li//a)[1] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51395}, goog:processID: 11904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51395/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 548957aaeb821c3be5e5569e990c5fa7
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitForElementVisible(WaitUtils.java:15)
+	at pages.ProductListingPage.applyPriceFilter(ProductListingPage.java:40)
+	at stepdefinitions.ProductListingSteps.user_applies_price_filter(ProductListingSteps.java:40)
+	at ✽.user applies price filter(file:///E:/Project/CapstoneAmazon/src/test/resources/features/productListing.feature:11)
+
+  Then filtered results should be displayed              # stepdefinitions.ProductListingSteps.filtered_results_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:14:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:14:05 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply brand filter and verify filtered results&quot;, &quot;Product Listing&quot;](17)" classname="runners.TestRunner" time="76.043">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id=&apos;filter-p_123&apos;]//li//a)[1] (tried for 10 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58000}, goog:processID: 20884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58000/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: ab3ac76a7d282054766107c2c55a3eb3" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id='filter-p_123']//li//a)[1] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58000}, goog:processID: 20884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58000/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ab3ac76a7d282054766107c2c55a3eb3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitForElementVisible(WaitUtils.java:15)
+	at pages.ProductListingPage.applyBrandFilter(ProductListingPage.java:53)
+	at stepdefinitions.ProductListingSteps.user_applies_brand_filter(ProductListingSteps.java:50)
+	at ✽.user applies brand filter(file:///E:/Project/CapstoneAmazon/src/test/resources/features/productListing.feature:17)
+]]></failure>
+    <system-out><![CDATA[
+Scenario: Apply brand filter and verify filtered results # src/test/resources/features/productListing.feature:14
+  Given user launches Amazon application                 # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "mobile"                        # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user applies brand filter                          # stepdefinitions.ProductListingSteps.user_applies_brand_filter()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: (//ul[@id='filter-p_123']//li//a)[1] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.17.0', revision: 'e52b1be057*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Venka\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58000}, goog:processID: 20884, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58000/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ab3ac76a7d282054766107c2c55a3eb3
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at utils.WaitUtils.waitForElementVisible(WaitUtils.java:15)
+	at pages.ProductListingPage.applyBrandFilter(ProductListingPage.java:53)
+	at stepdefinitions.ProductListingSteps.user_applies_brand_filter(ProductListingSteps.java:50)
+	at ✽.user applies brand filter(file:///E:/Project/CapstoneAmazon/src/test/resources/features/productListing.feature:17)
+
+  Then filtered results should be displayed              # stepdefinitions.ProductListingSteps.filtered_results_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:15:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:15:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Clear applied filters and verify results reset&quot;, &quot;Product Listing&quot;](18)" classname="runners.TestRunner" time="28.904">
+    <system-out><![CDATA[
+Scenario: Clear applied filters and verify results reset # src/test/resources/features/productListing.feature:20
+  Given user launches Amazon application                 # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "mobile"                        # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user clears all filters                            # stepdefinitions.ProductListingSteps.user_clears_all_filters()
+  Then product results should be reset                   # stepdefinitions.ProductListingSteps.product_results_should_be_reset()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:16:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:16:16 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using valid keyword&quot;, &quot;Amazon Search&quot;](19)" classname="runners.TestRunner" time="12.887">
+    <system-out><![CDATA[
+Scenario: Search for a product using valid keyword # src/test/resources/features/search.feature:3
+  Given user launches Amazon application           # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                  # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then search results page should be displayed     # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:16:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:16:45 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using invalid keyword&quot;, &quot;Amazon Search&quot;](20)" classname="runners.TestRunner" time="15.61">
+    <system-out><![CDATA[
+Scenario: Search for a product using invalid keyword       # src/test/resources/features/search.feature:8
+  Given user launches Amazon application                   # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "tdytdyjdky"                      # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then search results page should be displayed for invalid # stepdefinitions.SearchSteps.search_results_page_should_be_displayed_for_invalid()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:16:58 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:16:58 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using special characters&quot;, &quot;Amazon Search&quot;](21)" classname="runners.TestRunner" time="14.899">
+    <system-out><![CDATA[
+Scenario: Search for a product using special characters # src/test/resources/features/search.feature:13
+  Given user launches Amazon application                # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "@@@###"                       # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then search results page should be displayed          # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:17:14 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:17:14 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify search results page is displayed&quot;, &quot;Amazon Search&quot;](22)" classname="runners.TestRunner" time="16.227">
+    <system-out><![CDATA[
+Scenario: Verify search results page is displayed # src/test/resources/features/search.feature:18
+  Given user launches Amazon application          # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "mobile"                 # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then search results page should be displayed    # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:17:28 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:17:28 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify products are listed based on search keyword&quot;, &quot;Amazon Search&quot;](23)" classname="runners.TestRunner" time="16.954">
+    <system-out><![CDATA[
+Scenario: Verify products are listed based on search keyword # src/test/resources/features/search.feature:23
+  Given user launches Amazon application                     # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "mobile"                            # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  Then products should be listed based on search keyword     # stepdefinitions.SearchSteps.products_should_be_listed_based_on_search_keyword()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:17:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:17:45 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort products by Price: Low to High&quot;, &quot;Product Sorting&quot;](24)" classname="runners.TestRunner" time="14.246">
+    <system-out><![CDATA[
+Scenario: Sort products by Price: Low to High     # src/test/resources/features/sorting.feature:3
+  Given user launches Amazon application          # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                 # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user sorts products by "Price: Low to High" # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  Then products should be sorted accordingly      # stepdefinitions.SortingSteps.products_should_be_sorted_accordingly()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:18:02 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:18:02 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort products by Customer Review&quot;, &quot;Product Sorting&quot;](25)" classname="runners.TestRunner" time="15.701">
+    <system-out><![CDATA[
+Scenario: Sort products by Customer Review          # src/test/resources/features/sorting.feature:9
+  Given user launches Amazon application            # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                   # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user sorts products by "Avg. Customer Review" # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  Then products should be sorted accordingly        # stepdefinitions.SortingSteps.products_should_be_sorted_accordingly()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:18:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:18:16 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify sorting reflects correctly in product list&quot;, &quot;Product Sorting&quot;](26)" classname="runners.TestRunner" time="11.701">
+    <system-out><![CDATA[
+Scenario: Verify sorting reflects correctly in product list # src/test/resources/features/sorting.feature:15
+  Given user launches Amazon application                    # stepdefinitions.HomeSteps.user_launches_amazon_application()
+  When user searches for "laptop"                           # stepdefinitions.SearchSteps.user_searches_for(java.lang.String)
+  And user sorts products                                   # stepdefinitions.SortingSteps.user_sorts_products()
+  Then sorting should reflect correctly                     # stepdefinitions.SortingSteps.sorting_should_reflect_correctly()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 9:18:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 9:18:32 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.17.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
